@@ -29,8 +29,16 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Description &nbsp;&nbsp; * n차시 스터디 학습목표
 
-#### &nbsp;&nbsp;&nbsp;개인 스터디 진행 계획 작성.
+#### &nbsp;&nbsp;&nbsp;개인 스터디 진행 계획 작성
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Title : {subject} &nbsp;&nbsp; * 스터디 주제 작성
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Title : {topic} &nbsp;&nbsp; * 스터디할 내용 간단하게 적기
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Description &nbsp;&nbsp; * 스터디 세부사항 (optional)
+
+#### &nbsp;&nbsp;&nbsp;질문 작성
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Title : {topic} &nbsp;&nbsp; * 질문 주제 작성
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Label : Question
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Description &nbsp;&nbsp; * 세부 질문 작성
